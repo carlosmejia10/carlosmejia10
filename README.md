@@ -2,6 +2,8 @@
 
 Desarrollador full-stack junior en Bogotá. Trabajo con TypeScript, React, Node.js y Python. Me gradúo de Ingeniería de Sistemas (Pontificia Universidad Javeriana) en marzo de 2027.
 
+**Portafolio:** https://carlosmejia10.github.io
+
 ## Proyectos
 
 - **[MIPIT](https://github.com/MIPIT-PoC)**: middleware que conecta PIX, SPEI y Bre-B con un modelo común basado en ISO 20022. Tesis en equipo de cuatro. Trabajé en la interfaz, los adaptadores, la normalización, la persistencia y las pruebas.
