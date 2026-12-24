@@ -16,4 +16,4 @@ Desarrollador full-stack junior en Bogotá. Trabajo con TypeScript, React, Node.
 
 [LinkedIn](https://www.linkedin.com/in/carlosestebanmejia/) · mejiaesteban10@gmail.com
 
-Disponible desde el 5 de febrero de 2027, en Bogotá o remoto.
+Trabajo en Bogotá o remoto.
